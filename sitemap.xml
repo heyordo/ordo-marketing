@@ -60,4 +60,9 @@
     <loc>https://heyordo.app/support/</loc>
     <priority>0.5</priority>
   </url>
-<url><loc>https://heyordo.app/whats-new/</loc></url><url><loc>https://heyordo.app/adhd/</loc></url><url><loc>https://heyordo.app/students/</loc></url><url><loc>https://heyordo.app/compare/tiimo/</loc></url><url><loc>https://heyordo.app/compare/structured/</loc></url></urlset>
+<url><loc>https://heyordo.app/whats-new/</loc></url><url><loc>https://heyordo.app/adhd/</loc></url><url><loc>https://heyordo.app/students/</loc></url><url><loc>https://heyordo.app/compare/tiimo/</loc></url><url><loc>https://heyordo.app/compare/structured/</loc></url>
+  <url>
+    <loc>https://heyordo.app/articles/organize-syllabus-deadlines/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+</urlset>
