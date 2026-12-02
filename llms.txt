@@ -23,3 +23,9 @@ Ordo: Brain Dump & Planner is a free iPhone app. You say or type everything on y
 - [Compare](https://heyordo.app/compare/)
 - [Press kit](https://heyordo.app/press/)
 - [Privacy policy](https://heyordo.app/privacy/)
+
+## Guides
+
+- [Organize syllabus deadlines on iPhone](https://heyordo.app/articles/organize-syllabus-deadlines/): Check assignment and exam dates in the original syllabus and choose what to add.
+- [Best brain dump apps for iPhone](https://heyordo.app/articles/best-brain-dump-apps-for-iphone/): Compare six apps by what they do after capture.
+- [How to brain dump](https://heyordo.app/articles/brain-dump-method/): A five-minute method for capturing and sorting mixed thoughts.
