@@ -1,5 +1,5 @@
 {
-  "name": "Ordo: Brain Dump",
+  "name": "Ordo: Brain Dump & Planner",
   "short_name": "Ordo",
   "icons": [
     {
@@ -13,7 +13,7 @@
       "type": "image/png"
     }
   ],
-  "theme_color": "#000000",
-  "background_color": "#000000",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
   "display": "standalone"
 }

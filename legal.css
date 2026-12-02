@@ -65,3 +65,8 @@ main > p, main > ul { color: #505050; }
 .meta { line-height: 1.7; }
 .site-link:before { content: ''; display: inline-block; width: 36px; height: 36px; margin-right: 10px; vertical-align: -9px; border-radius: 9px; background: #000 url('/logo-original.png') center / 116% no-repeat; }
 @media (max-width: 520px) { .contact { padding: 20px; overflow-wrap: anywhere; } }
+
+:root{--black:#fff;--coral:#cc3200;--coral-light:#cc3200}.site-link:before{background-color:#fff;background-size:100%}
+
+/* Accessible contact and navigation targets. */
+a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }

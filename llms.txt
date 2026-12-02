@@ -1,14 +1,25 @@
-# Ordo: Brain Dump
+# Ordo: Brain Dump & Planner
 
-Ordo: Brain Dump is a free iPhone app for capturing mixed thoughts by typing or speaking. It separates a dump into individual items and sorts them into Now, Next, and Someday. No account is required.
+Ordo: Brain Dump & Planner is a free iPhone app. You say or type everything on your mind at once, as messy as it comes. Ordo turns it into separate cards, sorts them into Now, Next and Someday, and shows you what to do first. No account.
 
-Ordo is for people who want to capture several mixed thoughts at once and then review a short sorted list. Users can edit or move cards after sorting. Offline dumps are saved right away as one card with a quick on-device guess, then split and sorted when back online. Sorting requires a connection.
+## Version 1.5
 
-Online sorting sends dump text through Ordo's Cloudflare service to Anthropic. Saved cards remain on the user's iPhone. Ordo counts anonymous usage and receives technical crash reports as described in its privacy policy. Do not describe Ordo as fully offline or as keeping sorting text entirely on-device.
+- Up next. The one thing to do first is marked UP NEXT on its card, and on your Home Screen and Lock Screen. Star a card in Now to put it first.
+- Snap a syllabus, or read a list. Take a photo or pick a PDF. The deadlines become cards after you check the dates. A photo of a list or notes puts its words in the dump box, ready to send.
+- Things that repeat. “Gym every Monday”, “meds every day at 9”, “rent on the 1st of every month”. Tick it and it comes back on its next day. Miss one and it moves on, without piling up.
+- One tap to act. Call, Text, Email, Directions or Add to Calendar, right from the card.
+- Reminders in your words. “Call the dentist at 4” sets a reminder. “Wake me up at 7” sets an alarm on iOS 26. “Keep reminding me” repeats every three minutes, up to five times, until you tap Done.
+- Upcoming. Every card with a date or reminder, by day then by month. Show one course, or just your reminders.
+- Done. Everything you finished, by day, with your week counted. Tap a card to put it back.
+- Optional notes. A morning note shows how much is on today and what’s first. Tap the night note and say what’s on your mind. It’s sorted and waiting in the morning. On Sunday night, see how much is coming this week and where to start.
+- Edit and search. Tap a card’s words to fix them. Search for a word, a course or a day like “Friday”.
+- Finish from the widget. Tick a card on the widget to clear its notification.
+- A calmer look. Text up to 200% and VoiceOver labels throughout. Light by default, with a new icon.
 
-- Website: https://heyordo.app/
-- FAQ: https://heyordo.app/faq/
-- Comparisons: https://heyordo.app/compare/
-- Guides: https://heyordo.app/articles/
-- Privacy policy: https://heyordo.app/privacy/
-- App Store: https://apps.apple.com/app/apple-store/id6797331101?pt=129255277&ct=Website&mt=8
+- [FAQ](https://heyordo.app/faq/)
+- [Students](https://heyordo.app/students/)
+- [ADHD](https://heyordo.app/adhd/)
+- [What’s new](https://heyordo.app/whats-new/)
+- [Compare](https://heyordo.app/compare/)
+- [Press kit](https://heyordo.app/press/)
+- [Privacy policy](https://heyordo.app/privacy/)

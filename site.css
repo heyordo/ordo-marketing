@@ -204,3 +204,5 @@ footer { border-top: 1px solid var(--line); padding-block: 32px; }
   .button { transition: none; }
   .button:hover { transform: none; }
 }
+
+:root{--paper:#fff;--coral:#ff5a24;--coral-dark:#cc3200}.brand-icon{background:#fff}.brand-icon img{transform:none}
