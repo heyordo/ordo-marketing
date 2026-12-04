@@ -7,6 +7,7 @@
   </url>
   <url>
     <loc>https://heyordo.app/articles/</loc>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -25,6 +26,7 @@
   </url>
   <url>
     <loc>https://heyordo.app/articles/brain-dump-method/</loc>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -68,5 +70,9 @@
   <url>
     <loc>https://heyordo.app/articles/organize-syllabus-deadlines/</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://heyordo.app/articles/brain-dump-to-do-list/</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
 </urlset>
