@@ -1,12 +1,21 @@
-/* A quiet personal note beside the final download, with a clear story link. */
-.founder-story { max-width: 480px; margin: 30px auto 0; padding-top: 24px; border-top: 1px solid #d8d3cc; color: #1a1918; }
-.founder-story .founder-label { margin: 0 0 10px; font-size: 24px; font-weight: 700; line-height: 1.25; }
-.founder-story .founder-note { margin: 0; font-size: 18px; line-height: 1.55; }
-.founder-story .founder-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 8px; font-size: 17px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+/* The maker story and download form one compact closing section. */
+.home .endcard-content { display: grid; grid-template-columns: minmax(0,300px) minmax(0,500px); align-items: center; justify-content: center; gap: 64px; padding-block: 54px; text-align: left; }
+.home .endcard-content .end-mascot { width: 100%; max-width: 300px; margin: 0; }
+.endcard-copy { min-width: 0; }
+.founder-story { margin: 0; color: #1a1918; }
+.founder-story .founder-label { margin: 0 0 14px; font-size: 28px; font-weight: 700; line-height: 1.2; letter-spacing: -.025em; }
+.founder-story .founder-note { margin: 0; max-width: 35ch; font-size: 21px; line-height: 1.5; }
+.founder-story .founder-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 8px; font-size: 16px; text-decoration: underline; text-underline-offset: 4px; }
+.founder-story .founder-link span { text-decoration: none; }
 .founder-link:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+.founder-download { margin-top: 22px; padding-top: 22px; border-top: 1px solid #d8d3cc; }
+.founder-download .availability { font-size: 15px; }
+.founder-download .badge { margin-top: 12px; }
 .maker-story { scroll-margin-top: 130px; }
 @media (max-width: 760px) {
- .founder-story { margin-top: 26px; padding-top: 22px; }
- .founder-story .founder-label { font-size: 22px; }
- .founder-story .founder-note { font-size: 17px; }
+ .home .endcard-content { grid-template-columns: minmax(0,460px); gap: 12px; padding-block: 28px 38px; }
+ .home .endcard-content .end-mascot { width: 160px; margin-inline: auto; }
+ .founder-story .founder-label { font-size: 25px; margin-bottom: 10px; }
+ .founder-story .founder-note { font-size: 18px; }
+ .founder-download { margin-top: 16px; padding-top: 18px; }
 }
