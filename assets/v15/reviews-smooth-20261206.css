@@ -1,0 +1,29 @@
+/* One seamless review row. Native scrolling is reserved for reading mode. */
+.customer-reviews { --review-width: 360px; --review-gap: 20px; margin: 0 0 60px; text-align: left; }
+.reviews-viewport { overflow-x: auto; padding-block: 3px; scrollbar-width: none; -ms-overflow-style: none; overflow-anchor: none; }
+.reviews-viewport::-webkit-scrollbar { display: none; width: 0; height: 0; }
+.reviews-track { display: flex; flex-flow: row nowrap; width: max-content; gap: var(--review-gap); overflow: visible; padding: 0; margin: 0; align-items: stretch; }
+.reviews-track.reviews-loop { gap: 0; }
+.reviews-group { display: flex; flex: 0 0 auto; gap: var(--review-gap); padding-inline-end: var(--review-gap); align-items: stretch; }
+.reviews-group[hidden] { display: none; }
+.review-card { box-sizing: border-box; margin: 0; display: flex; flex-direction: column; flex: 0 0 var(--review-width); width: var(--review-width); min-width: 0; padding: 26px; border-radius: 26px; background: #f4f2ef; color: #1a1918; }
+.review-card .review-stars { margin: 0; font: 600 21px/1.3 system-ui,sans-serif; letter-spacing: .08em; }
+.review-card h3 { margin: 16px 0 14px; font-size: 24px; line-height: 1.18; letter-spacing: -.028em; }
+.review-card blockquote { margin: 0 0 20px; }
+.review-card .review-text { margin: 0; font-size: 18px; line-height: 1.5; white-space: pre-wrap; overflow: visible; }
+.review-card .review-note { font-size: 13px; margin: auto 0 6px; }
+.review-card .review-author { display: flex; align-items: center; min-height: 44px; font-size: 14px; line-height: 1.5; font-style: normal; }
+.review-card .review-author a { display: inline-flex; align-items: center; min-height: 44px; }
+.reviews-viewport:focus-visible { outline: 3px solid #1a1918; outline-offset: 4px; }
+.customer-reviews.reviews-enhanced .reviews-viewport { overflow: hidden; }
+.customer-reviews.reviews-manual .reviews-viewport { overflow-x: auto; }
+@media(max-width:760px) {
+ .customer-reviews { --review-width: calc(100vw - 76px); --review-gap: 14px; margin-bottom: 45px; }
+ .review-card { padding: 24px; }
+ .review-card h3 { font-size: 23px; }
+ .review-card .review-text { font-size: 17px; line-height: 1.5; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .reviews-viewport { overflow-x: auto; }
+ .reviews-group[data-review-copy] { display: none; }
+}
