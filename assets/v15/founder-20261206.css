@@ -1,0 +1,12 @@
+/* A quiet personal note beside the final download, with a clear story link. */
+.founder-story { max-width: 480px; margin: 30px auto 0; padding-top: 24px; border-top: 1px solid #d8d3cc; color: #1a1918; }
+.founder-story .founder-label { margin: 0 0 10px; font-size: 24px; font-weight: 700; line-height: 1.25; }
+.founder-story .founder-note { margin: 0; font-size: 18px; line-height: 1.55; }
+.founder-story .founder-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 8px; font-size: 17px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.founder-link:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+.maker-story { scroll-margin-top: 130px; }
+@media (max-width: 760px) {
+ .founder-story { margin-top: 26px; padding-top: 22px; }
+ .founder-story .founder-label { font-size: 22px; }
+ .founder-story .founder-note { font-size: 17px; }
+}
