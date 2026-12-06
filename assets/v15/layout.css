@@ -395,21 +395,25 @@ a[href], button, summary { min-width: 44px; min-height: 44px; }
  .download-band .closing { padding-bottom: 40px; }
 }
 
-/* App Store review cards: native swipe on phones, three columns on desktop. */
+/* App Store reviews: one manually scrollable row, gently moved by site.js. */
 .customer-reviews { margin: 0 0 60px; text-align: left; }
-.reviews-track { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; align-items: stretch; }
-.review-card { margin: 0; display: flex; flex-direction: column; min-width: 0; padding: 26px; border-radius: 26px; background: #f4f2ef; color: #1a1918; }
+.reviews-track { display: flex; gap: 20px; overflow-x: auto; overscroll-behavior-x: contain; padding: 3px 3px 18px; align-items: stretch; scrollbar-width: thin; }
+.review-card { margin: 0; display: flex; flex-direction: column; flex: 0 0 min(360px,85%); min-width: 0; padding: 26px; border-radius: 26px; background: #f4f2ef; color: #1a1918; }
 .review-card .review-stars { margin: 0; font: 600 21px/1.3 system-ui,sans-serif; letter-spacing: .08em; }
 .review-card h3 { margin: 16px 0 14px; font-size: 24px; line-height: 1.18; letter-spacing: -.028em; }
 .review-card blockquote { margin: 0 0 20px; }
 .review-card .review-text { margin: 0; font-size: 18px; line-height: 1.5; white-space: pre-wrap; overflow: visible; }
-.review-card .review-author { display: flex; align-items: center; min-height: 44px; margin-top: auto; font-size: 14px; line-height: 1.5; font-style: normal; }
+.review-card .review-note { font-size: 13px; margin: auto 0 6px; }
+.review-card .review-author { display: flex; align-items: center; min-height: 44px; font-size: 14px; line-height: 1.5; font-style: normal; }
 .review-card .review-author a { display: inline-flex; align-items: center; min-height: 44px; }
-.reviews-track:focus-visible { outline: 3px solid #1a1918; outline-offset: 4px; }
+.reviews-track:focus-visible, .reviews-controls button:focus-visible { outline: 3px solid #1a1918; outline-offset: 4px; }
+.reviews-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding-top: 12px; }
+.reviews-controls button { min-height: 44px; padding: 10px 16px; border: 1px solid currentColor; border-radius: 999px; background: transparent; color: inherit; font: inherit; font-size: 14px; cursor: pointer; }
+.reviews-controls button[hidden] { display: none; }
 @media(max-width:760px) {
  .customer-reviews { margin-bottom: 45px; }
- .reviews-track { display: flex; gap: 14px; overflow-x: auto; margin-inline: -18px; padding: 2px 18px 16px; scroll-snap-type: x mandatory; scroll-padding-inline: 18px; overscroll-behavior-x: contain; scrollbar-width: thin; }
- .review-card { flex: 0 0 calc(100% - 32px); padding: 24px; scroll-snap-align: start; }
+ .reviews-track { gap: 14px; margin-inline: -18px; padding: 3px 18px 18px; }
+ .review-card { flex-basis: calc(100% - 40px); padding: 24px; }
  .review-card h3 { font-size: 23px; }
  .review-card .review-text { font-size: 17px; line-height: 1.5; }
 }
