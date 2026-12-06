@@ -78,13 +78,87 @@ if (['heyordo.app', 'www.heyordo.app'].includes(location.hostname)) {
   document.head.append(script);
 }
 
-// Review browsing is manual; nothing moves until a visitor scrolls or clicks.
+// Forward-only review loop. Copies are decorative, never extra accessible reviews.
 for (const region of document.querySelectorAll('.customer-reviews')) {
   const track = region.querySelector('.reviews-track');
-  if (!track) continue;
+  const motion = region.querySelector('.reviews-motion');
+  if (!track || !motion) continue;
+  const originals = [...track.children];
+  const copies = originals.map(card => {
+    const copy = card.cloneNode(true);
+    copy.setAttribute('aria-hidden', 'true');
+    copy.setAttribute('role', 'presentation');
+    copy.setAttribute('data-review-copy', '');
+    copy.inert = true;
+    for (const link of copy.querySelectorAll('a')) link.removeAttribute('href');
+    track.append(copy);
+    return copy;
+  });
+  let paused = false, hovering = false, focused = false, dragging = false;
+  let inView = !('IntersectionObserver' in window);
+  let frame = 0, lastTime = 0, position = track.scrollLeft, holdUntil = 0;
+  let cycle = 0;
+  function measure() {
+    cycle = copies[0].offsetLeft - originals[0].offsetLeft;
+  }
+  function canMove() {
+    return inView && !document.hidden && !reducedMotion.matches && !paused && !hovering && !focused && !dragging;
+  }
+  function start() {
+    if (!frame && canMove()) {
+      position = track.scrollLeft;
+      lastTime = 0;
+      frame = requestAnimationFrame(tick);
+    }
+  }
+  function tick(now) {
+    frame = 0;
+    if (!canMove()) { lastTime = 0; return; }
+    const elapsed = lastTime ? Math.min(now - lastTime, 50) : 0;
+    lastTime = now;
+    if (now < holdUntil) position = track.scrollLeft;
+    else if (cycle > 0) {
+      position = (position + elapsed * 0.025) % cycle;
+      track.scrollLeft = position;
+    }
+    frame = requestAnimationFrame(tick);
+  }
+  function manualPause() { holdUntil = performance.now() + 6000; }
+  function preference() {
+    copies.forEach(copy => { copy.hidden = reducedMotion.matches; });
+    motion.hidden = reducedMotion.matches;
+    measure();
+    if (reducedMotion.matches && cycle > 0) track.scrollLeft %= cycle;
+    start();
+  }
+  motion.addEventListener('click', () => {
+    paused = !paused;
+    motion.textContent = paused ? 'Play motion' : 'Pause motion';
+    motion.setAttribute('aria-pressed', String(paused));
+    start();
+  });
   for (const [selector, direction] of [['.reviews-prev', -1], ['.reviews-next', 1]]) {
     region.querySelector(selector)?.addEventListener('click', () => {
+      manualPause();
       track.scrollBy({ left: direction * Math.min(380, track.clientWidth * 0.9), behavior: reducedMotion.matches ? 'auto' : 'smooth' });
     });
   }
+  region.addEventListener('mouseenter', () => { hovering = true; });
+  region.addEventListener('mouseleave', () => { hovering = false; start(); });
+  region.addEventListener('focusin', () => { focused = true; });
+  region.addEventListener('focusout', event => { focused = region.contains(event.relatedTarget); if (!focused) start(); });
+  track.addEventListener('pointerdown', () => { dragging = true; manualPause(); }, { passive: true });
+  for (const event of ['pointerup', 'pointercancel']) window.addEventListener(event, () => {
+    if (dragging) { dragging = false; manualPause(); start(); }
+  }, { passive: true });
+  track.addEventListener('wheel', manualPause, { passive: true });
+  track.addEventListener('keydown', manualPause);
+  document.addEventListener('visibilitychange', start);
+  reducedMotion.addEventListener('change', preference);
+  if ('IntersectionObserver' in window) new IntersectionObserver(entries => {
+    inView = entries.some(entry => entry.isIntersecting); start();
+  }, { threshold: 0.1 }).observe(region);
+  if ('ResizeObserver' in window) new ResizeObserver(measure).observe(track);
+  else window.addEventListener('resize', measure);
+  preference();
 }
