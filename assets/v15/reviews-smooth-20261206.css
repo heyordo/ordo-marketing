@@ -27,3 +27,7 @@
  .reviews-viewport { overflow-x: auto; }
  .reviews-group[data-review-copy] { display: none; }
 }
+
+/* Browse in either direction without interrupting the automatic glide. */
+.customer-reviews.reviews-enhanced:not(.reviews-manual) .reviews-viewport { touch-action: pan-y pinch-zoom; cursor: grab; user-select: none; -webkit-user-select: none; }
+.reviews-viewport.reviews-dragging, .reviews-viewport.reviews-dragging * { cursor: grabbing; user-select: none; -webkit-user-select: none; }

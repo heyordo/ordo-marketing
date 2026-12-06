@@ -133,6 +133,59 @@ for (const region of document.querySelectorAll('.customer-reviews')) {
     }
     playback();
   }
+  function browse(pixels) {
+    if (!animation || !duration) return;
+    const current = Number(animation.currentTime) || 0;
+    animation.currentTime = ((current + pixels / speed * 1000) % duration + duration) % duration;
+    remember();
+  }
+  viewport.addEventListener('wheel', event => {
+    if (!animation || !event.cancelable || event.ctrlKey) return;
+    const horizontal = Math.abs(event.deltaX) > Math.abs(event.deltaY);
+    if (!horizontal && !event.shiftKey) return; // Keep ordinary page scrolling vertical.
+    const delta = horizontal ? event.deltaX : event.deltaY;
+    const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? viewport.clientWidth : 1;
+    event.preventDefault();
+    browse(delta * unit);
+  }, { passive: false });
+
+  let drag = null, suppressClick = false;
+  viewport.addEventListener('pointerdown', event => {
+    suppressClick = false;
+    if (!animation || !event.isPrimary || event.button !== 0) return;
+    drag = { id: event.pointerId, x: event.clientX, y: event.clientY, lastX: event.clientX, active: false };
+  });
+  viewport.addEventListener('pointermove', event => {
+    if (!drag || event.pointerId !== drag.id) return;
+    const dx = event.clientX - drag.x, dy = event.clientY - drag.y;
+    if (!drag.active) {
+      if (Math.max(Math.abs(dx), Math.abs(dy)) < 6) return;
+      if (Math.abs(dy) >= Math.abs(dx)) { drag = null; return; }
+      drag.active = true;
+      suppressClick = true;
+      viewport.classList.add('reviews-dragging');
+      viewport.setPointerCapture(event.pointerId);
+    }
+    if (event.cancelable) event.preventDefault();
+    browse(drag.lastX - event.clientX);
+    drag.lastX = event.clientX;
+  });
+  function endDrag(event) {
+    if (!drag || event.pointerId !== drag.id) return;
+    if (viewport.hasPointerCapture(event.pointerId)) viewport.releasePointerCapture(event.pointerId);
+    drag = null;
+    viewport.classList.remove('reviews-dragging');
+  }
+  for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) viewport.addEventListener(type, endDrag);
+  viewport.addEventListener('dragstart', event => { if (animation) event.preventDefault(); });
+  viewport.addEventListener('click', event => {
+    if (!suppressClick) return;
+    suppressClick = false;
+    if (event.detail === 0) return; // Never swallow keyboard or assistive activation.
+    event.preventDefault();
+    event.stopPropagation();
+  }, true);
+
   viewport.addEventListener('focusin', event => {
     // Keyboard users get a stationary, scrollable original list without buttons.
     if (!event.target.matches(':focus-visible')) return;
