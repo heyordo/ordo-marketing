@@ -26,6 +26,8 @@ Ordo: Brain Dump & Planner is a free iPhone app. You say or type everything on y
 
 ## Guides
 
+- [Voice brain dump on iPhone](https://heyordo.app/articles/voice-brain-dump-iphone/): Choose audio or editable text, check transcription, and review tasks and reminders.
+
 - [Turn a brain dump into a to-do list](https://heyordo.app/articles/brain-dump-to-do-list/): A worked example of reviewing mixed thoughts, checking dates and choosing the next action.
 
 - [Organize syllabus deadlines on iPhone](https://heyordo.app/articles/organize-syllabus-deadlines/): Check assignment and exam dates in the original syllabus and choose what to add.
