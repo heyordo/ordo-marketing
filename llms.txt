@@ -2,6 +2,8 @@
 
 Ordo: Brain Dump & Planner is a free iPhone app. You say or type everything on your mind at once, as messy as it comes. Ordo turns it into separate cards, sorts them into Now, Next and Someday, and shows you what to do first. No account.
 
+Current version: 1.5.1. See [What’s new](https://heyordo.app/whats-new/) for the latest release notes.
+
 ## Version 1.5
 
 - Up next. The one thing to do first is marked UP NEXT on its card, and on your Home Screen and Lock Screen. Star a card in Now to put it first.
