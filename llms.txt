@@ -28,6 +28,8 @@ Current version: 1.5.1. See [What’s new](https://heyordo.app/whats-new/) for t
 
 ## Guides
 
+- [Student weekly reset](https://heyordo.app/articles/student-weekly-reset/): Review confirmed deadlines, compare planned work with available time, and use a weekly checklist. Includes a fictional capacity example.
+
 - [Voice brain dump on iPhone](https://heyordo.app/articles/voice-brain-dump-iphone/): Choose audio or editable text, check transcription, and review tasks and reminders.
 
 - [Turn a brain dump into a to-do list](https://heyordo.app/articles/brain-dump-to-do-list/): A worked example of reviewing mixed thoughts, checking dates and choosing the next action.
