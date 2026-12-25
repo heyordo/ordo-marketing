@@ -2,7 +2,17 @@
 
 Ordo: Brain Dump & Planner is a free iPhone app. You say or type everything on your mind at once, as messy as it comes. Ordo turns it into separate cards, sorts them into Now, Next and Someday, and shows you what to do first. No account.
 
-Current version: 1.5.1. See [What’s new](https://heyordo.app/whats-new/) for the latest release notes.
+Current version: 1.6. See [What’s new](https://heyordo.app/whats-new/) for the latest release notes.
+
+## Version 1.6
+
+- Up next, one step at a time. A big thing comes with small steps. Tap Start for one at a time, with a timer. Stuck? It shows you how.
+- The octopus came alive. It takes your words when you dump, holds on to Up next, and naps once Now is clear.
+- Type to Ordo from anywhere. A new button for Control Center and your Lock Screen, on iOS 18 or later. Ordo opens with the keyboard up.
+- 10 dumps a week, free. See what’s left in Settings. Invite a friend and you both get 10 extra dumps.
+- Your syllabus in your calendar. Turn on Add to Calendar while you check the dates, and every deadline goes in.
+- Call it a day. What’s left moves out of the way, and comes back in the morning.
+- Your last 4 weeks in Done. Swipe back through them, and share any week as a picture, in the color you like.
 
 ## Version 1.5
 
@@ -13,7 +23,7 @@ Current version: 1.5.1. See [What’s new](https://heyordo.app/whats-new/) for t
 - Reminders in your words. “Call the dentist at 4” sets a reminder. “Wake me up at 7” sets an alarm on iOS 26. “Keep reminding me” repeats every three minutes, up to five times, until you tap Done.
 - Upcoming. Every card with a date or reminder, by day then by month. Show one course, or just your reminders.
 - Done. Everything you finished, by day, with your week counted. Tap a card to put it back.
-- Optional notes. A morning note shows how much is on today and what’s first. Tap the night note and say what’s on your mind. It’s sorted and waiting in the morning. On Sunday night, see how much is coming this week and where to start.
+- Optional notes. The morning note comes Monday, Wednesday and Friday with one thing to start with, or every day if you choose. The afternoon note comes at 2 PM only when something due that day is still open. On Sunday at 7 PM you see what you got done, or what’s coming. The night note, on Wednesdays, is off until you switch it on. Any day you’ve already opened Ordo, they stay quiet.
 - Edit and search. Tap a card’s words to fix them. Search for a word, a course or a day like “Friday”.
 - Finish from the widget. Tick a card on the widget to clear its notification.
 - A calmer look. Text up to 200% and VoiceOver labels throughout. Light by default, with a new icon.

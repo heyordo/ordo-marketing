@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://heyordo.app/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://heyordo.app/articles/best-brain-dump-apps-for-iphone/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -32,11 +32,12 @@
   </url>
   <url>
     <loc>https://heyordo.app/faq/</loc>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://heyordo.app/press/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -67,18 +68,19 @@
   </url>
   <url>
     <loc>https://heyordo.app/support/</loc>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.5</priority>
   </url>
-<url><loc>https://heyordo.app/whats-new/</loc></url><url><loc>https://heyordo.app/adhd/</loc></url><url><loc>https://heyordo.app/students/</loc></url><url><loc>https://heyordo.app/compare/tiimo/</loc></url><url><loc>https://heyordo.app/compare/structured/</loc></url>
+<url><loc>https://heyordo.app/whats-new/</loc><lastmod>2026-12-25</lastmod></url><url><loc>https://heyordo.app/adhd/</loc><lastmod>2026-12-25</lastmod></url><url><loc>https://heyordo.app/students/</loc><lastmod>2026-12-25</lastmod></url><url><loc>https://heyordo.app/compare/tiimo/</loc></url><url><loc>https://heyordo.app/compare/structured/</loc></url>
   <url>
     <loc>https://heyordo.app/articles/organize-syllabus-deadlines/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://heyordo.app/articles/brain-dump-to-do-list/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-25</lastmod>
   </url>
-  <url><loc>https://heyordo.app/articles/voice-brain-dump-iphone/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://heyordo.app/articles/voice-brain-dump-iphone/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://heyordo.app/articles/student-weekly-reset/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://heyordo.app/articles/brain-dump-vs-journaling/</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>
