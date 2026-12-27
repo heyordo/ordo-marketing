@@ -417,3 +417,34 @@ a[href], button, summary { min-width: 44px; min-height: 44px; }
  .review-card h3 { font-size: 23px; }
  .review-card .review-text { font-size: 17px; line-height: 1.5; }
 }
+
+
+/* Reader-first Guides and a restrained homepage spacing pass. */
+.guide-topics { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0 46px; }
+.guide-topics a { min-height:44px; padding:10px 17px; border:1px solid var(--line); border-radius:999px; font-size:15px; font-weight:600; text-decoration:none; }
+.guide-topics a:hover { border-color:var(--ink); background:#f4f2ef; }
+.guide-group { margin-top:48px; scroll-margin-top:125px; }
+.guide-group>h2 { font-size:36px; }
+.guide-group-intro { max-width:58ch; margin:12px 0 22px; color:var(--muted); }
+.guide-group .article-row h3 { font-size:29px; max-width:30ch; }
+.guide-group .article-row:hover h3 { text-decoration:underline; text-underline-offset:.16em; }
+.nav .desktop-link[aria-current="page"] { text-decoration:underline; text-underline-offset:.3em; }
+.home .feature-block { padding-block:64px; }
+.home .student-section .feature-block { padding-block:48px 64px; }
+.home .how-section { padding-top:36px; }
+.home .privacy-content { padding-block:64px; }
+.home .guide-discovery { padding-bottom:28px; }
+.home .download-band .closing { padding-block:64px 48px; }
+@media(max-width:760px) {
+ .guide-topics { gap:8px; margin:24px 0 36px; }
+ .guide-topics a { font-size:14px; padding:9px 14px; }
+ .guide-group { margin-top:38px; scroll-margin-top:95px; }
+ .guide-group>h2 { font-size:31px; }
+ .guide-group .article-row h3 { font-size:27px; }
+ .guide-group-intro { font-size:16px; }
+ .home .feature-block { padding-block:34px; }
+ .home .student-section .feature-block { padding-block:28px 36px; }
+ .home .how-section { padding-top:26px; }
+ .home .privacy-content { padding-block:42px; }
+ .home .download-band .closing { padding-block:40px 34px; }
+}
