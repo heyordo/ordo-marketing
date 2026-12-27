@@ -9,7 +9,7 @@ Current version: 1.6. See [What’s new](https://heyordo.app/whats-new/) for the
 - Up next, one step at a time. A big thing comes with small steps. Tap Start for one at a time, with a timer. Stuck? It shows you how.
 - The octopus came alive. It takes your words when you dump, holds on to Up next, and naps once Now is clear.
 - Type to Ordo from anywhere. A new button for Control Center and your Lock Screen, on iOS 18 or later. Ordo opens with the keyboard up.
-- 10 dumps a week, free. See what’s left in Settings. Invite a friend and you both get 10 extra dumps.
+- 20 dumps a week, free. See what’s left in Settings. Invite a friend and you both get 40 extra dumps.
 - Your syllabus in your calendar. Turn on Add to Calendar while you check the dates, and every deadline goes in.
 - Call it a day. What’s left moves out of the way, and comes back in the morning.
 - Your last 4 weeks in Done. Swipe back through them, and share any week as a picture, in the color you like.
