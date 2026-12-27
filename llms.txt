@@ -6,7 +6,7 @@ Current version: 1.6.1. See [What’s new](https://heyordo.app/whats-new/) for t
 
 ## Version 1.6.1
 
-- 20 dumps a week, free. It was 10.
+- 20 dumps a week, free.
 - Invite a friend and you both get 40 extra dumps, kept until you use them.
 - Up next is always the first card left in Now.
 - The card you drag to the top of Now stays on top.
