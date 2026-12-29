@@ -41,7 +41,7 @@ Current version: 1.6.1. See [What’s new](https://heyordo.app/whats-new/) for t
 - [ADHD](https://heyordo.app/adhd/)
 - [What’s new](https://heyordo.app/whats-new/)
 - [Compare](https://heyordo.app/compare/)
-- [Press kit](https://heyordo.app/press/): Current product facts, original screenshots and the existing silent Ordo 1.5 preview with a written walkthrough at [See Ordo in action](https://heyordo.app/press/#demo).
+- [Press kit](https://heyordo.app/press/): Current product facts, original screenshots and the supplied Ordo 1.6.2 preview with a written walkthrough at [See Ordo in action](https://heyordo.app/press/#demo).
 - [Privacy policy](https://heyordo.app/privacy/)
 
 ## Guides
