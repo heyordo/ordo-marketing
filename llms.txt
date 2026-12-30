@@ -2,7 +2,11 @@
 
 Ordo: Brain Dump & Planner is a free iPhone app. You say or type everything on your mind at once, as messy as it comes. Ordo turns it into separate cards, sorts them into Now, Next and Someday, and shows you what to do first. No account.
 
-Current version: 1.6.1. See [What’s new](https://heyordo.app/whats-new/) for the latest release notes.
+Current version: 1.6.2. See [What’s new](https://heyordo.app/whats-new/) for the latest release notes.
+
+## Version 1.6.2
+
+A small update. Ordo works just like before.
 
 ## Version 1.6.1
 
@@ -45,6 +49,10 @@ Current version: 1.6.1. See [What’s new](https://heyordo.app/whats-new/) for t
 - [Privacy policy](https://heyordo.app/privacy/)
 
 ## Guides
+
+- [How to start a big task](https://heyordo.app/articles/how-to-start-a-big-task/): Choose a small first action, work for a short session and leave a clear note for next time.
+
+- [Brain dump before bed](https://heyordo.app/articles/brain-dump-before-bed/): Write down open thoughts, mark what needs attention tomorrow and leave the rest for a later review.
 
 - [Brain dump vs journaling](https://heyordo.app/articles/brain-dump-vs-journaling/): Compare capture and reflection, with one fictional note taken in two directions.
 
